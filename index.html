@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu com Abas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+   <header>
+    <h1>Conceitos Sociológicos</h1>
+   </header>
+<p style="text-align: center;">Bem-vindo ao nosso site dedicado à sociologia! Aqui, você encontrará explicações claras sobre conceitos sociológicos, o que eles significam e como aplicá-los no dia a dia. Explore exemplos práticos para entender melhor a sociedade ao seu redor.</p>
+    
+        <div class="menu">
+
+            <button onclick="mostrarAba('aba1')">D</button>
+            <button onclick="mostrarAba('aba4')">G</button>
+            <button onclick="mostrarAba('aba3')">P</button>
+            <button onclick="mostrarAba('aba2')">P</button>
+            
+
+            
+        </div>
+        
+        <img src="socioloia.png" alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+
+
+        <div id="aba1" class="aba">
+            <h1>Diversidade étnico-racial?</h1>
+            <h3>O que é diversidade étnica racial?</h3>
+            <p style="text-align: justify;"> A educação das relações étnicos-raciais e para o ensino de história e cultura afro brasileira e Africana o termo raça é definido como “a construção social forjada nas tensas relações entre brancos e negros, muitas vezes simuladas como harmoniosa, nada tendo a ver com o conceito biológico de raça cunhado no século XVIII e hoje sobejamente superado.” (BRASIL, 2004).  Ressaltamos que o termo etnia, está atrelado a questão de pertencimento a algum grupo, ou seja, construção da identidade através do parentesco, religião, língua; território compartilhado, nacionalidade e forma física.<br>  Gomes (2004) destaca que, “o uso do termo etnia ganhou força para se referir aos ditos povos diferentes: judeus, índios, negros entre outros. A intenção era enfatizar que os grupos humanos não eram marcados por características biológicas herdadas dos seus pais, mães e ancestrais, mais sim, por processos históricos e culturais”.  (2004, p.50).
+             </p>
+             <h3>Racismo</h3>
+             <p style="text-align: justify;">Racismo é um sistema de discriminação e opressão baseado na crença de que raças humanas são inerentemente diferentes e hierarquicamente superiores ou inferiores umas às outras. Ele se manifesta por meio de preconceitos, atitudes e práticas que resultam em desvantagens ou privilégios, e pode ser encontrado em níveis individual, institucional e estrutural. O racismo é cientificamente falso e moralmente errado, e sua existência se perpetua por meio de estereótipos e desigualdades sociais, econômicas e políticas históricas.</p>
+            <div class="voltar">
+                <button onclick="voltarMenu()">Menu</button>
+            </div>
+        </div>
+        
+        <div id="aba2" class="aba">
+            <h1>Preconceitos socioculturais</h1>
+            <h3>O que é preconceito social? </h3>
+            <p style="text-align: justify;"> O preconceito social é um tipo de preconceito relacionado com a classe social, ou seja, está baseado no poder aquisitivo e padrão de vida dos indivíduos, sendo classificada basicamente em: ricos e pobres. No entanto, entre eles, ainda existem diversos grupos sociais, desde os milionários (mais ricos) e os miseráveis (mais pobres). Note que o preconceito social pode ocorrer entre pessoas do mesmo grupo social.  Segundo o filósofo alemão Karl Marx (1818-1883) a sociedade capitalista está dividida em dois grupos principais: a burguesia e o proletariado, onde um deles é o grupo dominante e o outro o dominado, fator que determina a diferença social ou a luta de classes.
+            </p>
+           
+
+            <div class="voltar">
+                <button onclick="voltarMenu()">Menu</button>
+            </div>
+        </div>
+    
+        <div id="aba3" class="aba">
+            <h1>Processo civilizador de Norbert Elias</h1>
+            <h3>O que é Processo civilizador de Norbert Elias?</h3>
+            <p  style="text-align: justify;"> Como Norbert Elias explica a mudança social? Segundo ele, a mudança social decorre do fato de que as cadeias de interdependência modificam-se. A teoria sociológica denomina esse processo de diferenciação e integração. As cadeias de interdependência se tornam mais complexas - e à medida que o grau de complexidade aumenta, antigas formações sociais são solapadas por uma nova. Esse é o critério para caracterizar diferentes formações sociais, que dão origem a uma nova estrutura de mentalidade. O que Elias chama de processo civilizador nada mais é, portanto, do que o reflexo direto das mudanças nas cadeias de interdependência humana, que tiveram origem nas próprias teias de interdependência sociais 
+            </p>
+           
+            <div class="voltar">
+                <button onclick="voltarMenu()">Menu</button>
+            </div>
+        </div>
+
+    </div>
+    <div id="aba4" class="aba">
+        <h1>GALERIA</h1>
+        <br>
+        <img src="etnico02.png" alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+<Br>
+        <img src="etnia.png" alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+<br> 
+<img src="grupo.png" alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+<br>
+        <img src="Roda.png  " alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+<br>
+        <img src="mapa.webp" alt="Imagem do Menu" style="width: 700px; height: auto; display: block; margin: 0 auto 100px;">
+
+
+
+
+
+
+    <script>
+        function mostrarAba(id) {
+            // Oculta todas as abas
+            const abas = document.querySelectorAll('.aba');
+            abas.forEach(aba => aba.classList.remove('active'));
+            
+            // Mostra a aba selecionada
+            document.getElementById(id).classList.add('active');
+        }
+        
+        function voltarMenu() {
+            // Oculta todas as abas para voltar ao menu
+            const abas = document.querySelectorAll('.aba');
+            abas.forEach(aba => aba.classList.remove('active'));
+        }
+    </script>
+</body>
+</html>
